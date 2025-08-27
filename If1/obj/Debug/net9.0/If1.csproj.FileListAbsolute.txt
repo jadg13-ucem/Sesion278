@@ -1,0 +1,14 @@
+C:\Users\labc205\Documents\jadg\if1\bin\Debug\net9.0\If1.exe
+C:\Users\labc205\Documents\jadg\if1\bin\Debug\net9.0\If1.deps.json
+C:\Users\labc205\Documents\jadg\if1\bin\Debug\net9.0\If1.runtimeconfig.json
+C:\Users\labc205\Documents\jadg\if1\bin\Debug\net9.0\If1.dll
+C:\Users\labc205\Documents\jadg\if1\bin\Debug\net9.0\If1.pdb
+C:\Users\labc205\Documents\jadg\if1\obj\Debug\net9.0\If1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labc205\Documents\jadg\if1\obj\Debug\net9.0\If1.AssemblyInfoInputs.cache
+C:\Users\labc205\Documents\jadg\if1\obj\Debug\net9.0\If1.AssemblyInfo.cs
+C:\Users\labc205\Documents\jadg\if1\obj\Debug\net9.0\If1.csproj.CoreCompileInputs.cache
+C:\Users\labc205\Documents\jadg\if1\obj\Debug\net9.0\If1.dll
+C:\Users\labc205\Documents\jadg\if1\obj\Debug\net9.0\refint\If1.dll
+C:\Users\labc205\Documents\jadg\if1\obj\Debug\net9.0\If1.pdb
+C:\Users\labc205\Documents\jadg\if1\obj\Debug\net9.0\If1.genruntimeconfig.cache
+C:\Users\labc205\Documents\jadg\if1\obj\Debug\net9.0\ref\If1.dll
